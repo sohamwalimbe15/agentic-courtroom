@@ -44,7 +44,7 @@ The judge is scoring who argued better from the evidence, not who is right. Smal
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/courtroom.git && cd courtroom
+git clone https://github.com/sohamwalimbe15/agentic-courtroom.git && cd agentic-courtroom
 uv sync
 ollama pull qwen2.5:7b && ollama pull qwen2.5:3b
 uv run uvicorn courtroom.app:app --port 8765     # then open http://127.0.0.1:8765
